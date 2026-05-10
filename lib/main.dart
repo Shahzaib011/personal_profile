@@ -79,8 +79,8 @@ class _ProfileCardScreenState extends State<ProfileCardScreen>
     name: 'Muhammad Shahzaib',
     profession: 'Flutter & PHP Developer',
     tagline: 'Crafting elegant apps & scalable backends',
-    phone: '+92 300 1234567',
-    email: 'shahzaib@example.com',
+    phone: '+92 3410440144',
+    email: 'shahzaibzaibi415@gmail.com',
     avatarUrl:
         'https://api.dicebear.com/8.x/avataaars/png?seed=shahzaib&backgroundColor=b6e3f4',
     skills: [
@@ -158,7 +158,7 @@ class _ProfileCardScreenState extends State<ProfileCardScreen>
       ),
       body: Center(
         child: SingleChildScrollView(
-          padding: const EdgeInsets.symmetric(horizontal: 24, vertical: 36),
+          padding: const EdgeInsets.symmetric(horizontal: 6, vertical: 36),
           child: FadeTransition(
             opacity: _fadeAnim,
             child: SlideTransition(
